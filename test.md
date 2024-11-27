@@ -2,13 +2,12 @@ Got it! If you want to embed the picture directly into an HTML webpage hosted on
 
 
 ---
-
 Steps to Embed a Picture Inside an HTML Page
 
 1. Create an HTML File
 
 Create an HTML file (index.html) and embed your picture using the <img> tag. Here's an example:
-
+``` html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,7 +36,7 @@ Create an HTML file (index.html) and embed your picture using the <img> tag. Her
     <p>This is your picture embedded in an HTML page.</p>
 </body>
 </html>
-
+```
 Replace my_picture.jpg with the name of your image file.
 
 
@@ -80,7 +79,7 @@ Use the following Python code to generate a QR code linking to your GitHub-hoste
 ---
 
 Complete Python Code for QR Code with Optional Logo
-
+```python
 import qrcode
 from PIL import Image, ImageDraw
 
@@ -141,7 +140,7 @@ output_file = "qr_webpage_with_picture.png"
 
 create_qr_for_webpage_with_logo(webpage_url, logo_file, output_file)
 
-
+```
 ---
 
 Behavior:
